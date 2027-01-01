@@ -3,7 +3,7 @@ import SwiftUI
 
 @main
 struct QRToolApp: App {
-    @State private var model = AppModel()
+    private let model = AppModel()
 
     init() {
         NSApplication.shared.setActivationPolicy(.regular)
